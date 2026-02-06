@@ -5,7 +5,7 @@ const packageDef = protoLoader.loadSync('proto/chat.proto');
 const grpcObj = grpc.loadPackageDefinition(packageDef);
 const chatPackage = grpcObj.chat;
 
-const clients = new Map(); // username -> stream
+const clients = new Map();
 
 function ChatStream(call) {
   let currentUser = null;
